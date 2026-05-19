@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.bai4_ss3.Bai4Ss3ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-18T07:05:02.240Z" hostname="DESKTOP-750M4LN" time="6.143">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.bai4_ss3.Bai4Ss3ApplicationTests" time="0.535"/>
+  <system-out><![CDATA[14:05:02.517 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai4_ss3.Bai4Ss3ApplicationTests]: Bai4Ss3ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:05:02.667 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai4_ss3.Bai4Ss3Application for test class com.example.bai4_ss3.Bai4Ss3ApplicationTests
+14:05:02.799 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.bai4_ss3.Bai4Ss3ApplicationTests]: Bai4Ss3ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:05:02.801 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.bai4_ss3.Bai4Ss3Application for test class com.example.bai4_ss3.Bai4Ss3ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-18T14:05:03.310+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] c.e.bai4_ss3.Bai4Ss3ApplicationTests     : Starting Bai4Ss3ApplicationTests using Java 17.0.12 with PID 2616 (started by Loc Nguyen in D:\BaiTapBenRIKKEIEDU\web sevice\session3\Bai4_ss3)
+2026-05-18T14:05:03.316+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] c.e.bai4_ss3.Bai4Ss3ApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-05-18T14:05:04.271+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-18T14:05:04.314+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 JPA repository interfaces.
+2026-05-18T14:05:04.953+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-18T14:05:05.091+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-18T14:05:05.971+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-18T14:05:06.029+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-18T14:05:06.523+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@602aeb87
+2026-05-18T14:05:06.525+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-18T14:05:06.609+07:00  WARN 2616 --- [Bai4_ss3] [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-18T14:05:06.631+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/ss3_bai4?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: ss3_bai4/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-18T14:05:07.150+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-18T14:05:07.162+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-18T14:05:07.268+07:00  WARN 2616 --- [Bai4_ss3] [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-18T14:05:07.831+07:00  INFO 2616 --- [Bai4_ss3] [    Test worker] c.e.bai4_ss3.Bai4Ss3ApplicationTests     : Started Bai4Ss3ApplicationTests in 4.921 seconds (process running for 6.9)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
